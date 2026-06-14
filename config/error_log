@@ -1,0 +1,4 @@
+[17-May-2026 07:34:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/yessban2/yesscourier.yessbangla.top/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/yessban2/yesscourier.yessbangla.top/config/mail.php on line 16
